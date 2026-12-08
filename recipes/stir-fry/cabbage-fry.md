@@ -1,4 +1,6 @@
+Cabbage stir fry
 
+- a tbsp oil or butter
 - 1-2 onions chunked
 - 1.5 bag baby carrots sliced
 - 2lbs chicken or beef
@@ -12,8 +14,8 @@
 - pasley (optional)
 
 
-# Instructions
-1. cut onions into chunks and sauté until translucent.
+# Instruction
+1. cut onions into chunks and sauté  with butter or oil until translucent.
 2. slice carrots and add to pot and cook until carrots soften.
 4. cut meat into chunks and add to pot.
 4. add soy bean paste and chicken stock.
